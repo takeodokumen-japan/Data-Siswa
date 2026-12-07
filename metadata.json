@@ -1,0 +1,8 @@
+{
+  "name": "SSW Rirekisho",
+  "description": "Aplikasi Manajemen Formulir Rirekisho Standar JIS & Penyimpanan Cloud Kandidat Tokutei Ginou",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
